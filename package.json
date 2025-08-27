@@ -12,5 +12,8 @@
     "project"
   ],
   "author": "nouman khan",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
 }
